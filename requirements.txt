@@ -1,0 +1,9 @@
+gradio
+transformers
+torch
+torchaudio
+soundfile
+numpy
+python-dotenv
+openai
+edge-tts
